@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arnadi Restaurant — Cocina Mediterránea en Alzira, Valencia</title>
+    <meta name="description" content="Arnadi Restaurant en Alzira, Valencia. Cocina mediterránea de autor, carnes a la brasa, bocadillos premium y producto local de temporada. Ganadores del Borreguet d'Or 2024 y 2025. Reserva al 960 06 70 70.">
+    <meta name="keywords" content="restaurante Alzira, restaurante Valencia, cocina mediterránea, carnes a la brasa, bocadillos premium, Borreguet d'Or, Arnadi Restaurant">
+    <meta property="og:title" content="Arnadi Restaurant — Cocina Mediterránea en Alzira">
+    <meta property="og:description" content="Cocina mediterránea de autor en Alzira. Carnes a la brasa, bocadillos premium y producto local. Ganadores del Borreguet d'Or 2024 y 2025.">
+    <meta property="og:type" content="restaurant.restaurant">
+    <meta property="og:locale" content="es_ES">
+    <meta name="robots" content="index, follow">
+    <meta name="geo.region" content="ES-VC">
+    <meta name="geo.placename" content="Alzira, Valencia">
+    <link rel="canonical" href="https://arnadirestaurant.com/">
+    <meta name="theme-color" content="#1a2e1a">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=DM+Sans:wght@300;400;500&family=Caveat:wght@400;600&family=Cormorant+Garamond:ital,wght@1,400;1,500;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- LOADER -->
+<div class="loader" id="loader">
+    <div class="loader-logo-wrap">
+        <!-- Logo SVG real, sin fondo, sin estrella -->
+        <svg class="loader-svg" viewBox="120 440 430 130" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <g fill="#e8a855">
+            <path d="M190.9 454.8c4 10.3 10.2 25.7 13.6 34.2 12.2 30 22.5 56 22.5 57 0 .6-3.5 1-8.3 1h-8.3l-5.7-14.3c-5.1-13-24.6-62.8-26.9-68.7-.8-2.2-1.7-.5-7.7 15-7.4 18.9-15.8 40.3-22.5 57l-4.2 10.5-8.7.3c-4.8.1-8.7.1-8.7-.2 0-.2 7.7-19.5 17.1-42.8 9.3-23.2 19.3-48 22.1-55.1l5.1-12.7h13.2z"/>
+            <path d="M522.8 472.8c.3 38.8-.2 45.1-4.1 52.9-3.3 6.8-11 14-18.7 17.5-6 2.8-8 3.2-14.9 3.2-9.7 0-12.1-.5-19.4-4.4-7.2-3.8-12-9.1-16-17.6-2.8-5.9-3.2-7.6-3.2-15.6.1-11.4 2.6-18.3 9.6-26 7-7.6 15.8-11.9 25.6-12.4l7.3-.3v14.8l-7 1.1q-17.1 2.7-19.8 17.4c-1.8 9.8 2.2 19.5 10 24.7 5.6 3.6 15.1 4.2 21.2 1.2 5.1-2.4 10.7-8.7 12.5-13.9.7-2.3 1.1-15.4 1.1-41.1 0-20.7.3-38 .7-38.4s3.9-.5 7.8-.4l7 .3z"/>
+            <path d="M544 450v14h-15v-28h15z"/>
+            <path d="M333.5 473.1c10.9 4.1 19.9 14.3 23 26 1.1 3.9 1.5 11.4 1.5 26.6V547h-16v-20.3c0-23.3-.9-28.4-6.2-33.4-5-4.7-9-6.3-15.8-6.3-6.9 0-11 1.4-15.8 5.5-4.4 3.7-6.1 7.3-6.9 14.5l-.6 6.1-7.6-.3-7.6-.3-.3-3c-.5-4 1.6-13 4-17.9 3.1-6.1 11.5-14.3 17.5-17.1 9.4-4.5 21-5 30.8-1.4"/>
+            <path d="M543.8 470.9c.1.1.2 17.2.2 38.1v38h-15v-77.2l7.3.5c3.9.3 7.3.6 7.5.6"/>
+            <path d="M272 478.5v7.5h-3c-5.6 0-13.1 2.2-16.1 4.7-1.6 1.4-4 4.4-5.2 6.7-2 3.8-2.2 5.6-2.3 26.6l-.2 22.5-7.7.3-7.7.3.4-25.3c.3-25.2.3-25.3 3-30.8 6.3-12.7 17.8-19.9 32.1-20h6.7z"/>
+            <path d="M416.4 474c8 3.1 17.4 12.5 20.7 20.6 2.2 5.5 2.4 7.4 2.7 29.1l.3 23.3H425l-.1-17.8c0-9.7-.2-19.7-.4-22.1-.5-6.2-4.4-13.1-9.4-16.6-3.7-2.6-5.3-3-11.9-3.3-7.3-.4-7.9-.2-12.7 3-6.8 4.6-10.6 11-10.6 17.9 0 7.1 1.2 10 6.7 15.9 4.8 5.1 11.1 8 17.6 8h2.9l-.3 7.2-.3 7.3-7-.1c-13-.1-25.4-8.4-31.8-21.3-2.9-6-3.2-7.4-3.2-16.1 0-8.8.3-10.1 3.4-16.4 5.1-10.4 14.2-18.1 24.5-20.7 5.6-1.4 17.7-.4 24 2.1"/>
+          </g>
+        </svg>
+        <div class="loader-ornament">
+            <span class="loader-orn-line"></span>
+            <span class="loader-orn-diamond"></span>
+            <span class="loader-orn-line"></span>
+        </div>
+    </div>
+</div>
+
+<!-- CURSOR -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-follower" id="cursorFollower"></div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+    <div class="nav-inner">
+        <!-- Logo: tipografía Nunito con tops cortados, igual que la imagen de marca -->
+        <a href="#inicio" class="nav-logo" aria-label="Arnadi Restaurant - Inicio">
+        <svg class="nav-logo-svg" viewBox="120 440 430 130" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="#e8a855">
+                <path d="M190.9 454.8c4 10.3 10.2 25.7 13.6 34.2 12.2 30 22.5 56 22.5 57 0 .6-3.5 1-8.3 1h-8.3l-5.7-14.3c-5.1-13-24.6-62.8-26.9-68.7-.8-2.2-1.7-.5-7.7 15-7.4 18.9-15.8 40.3-22.5 57l-4.2 10.5-8.7.3c-4.8.1-8.7.1-8.7-.2 0-.2 7.7-19.5 17.1-42.8 9.3-23.2 19.3-48 22.1-55.1l5.1-12.7h13.2z"/>
+                <path d="M522.8 472.8c.3 38.8-.2 45.1-4.1 52.9-3.3 6.8-11 14-18.7 17.5-6 2.8-8 3.2-14.9 3.2-9.7 0-12.1-.5-19.4-4.4-7.2-3.8-12-9.1-16-17.6-2.8-5.9-3.2-7.6-3.2-15.6.1-11.4 2.6-18.3 9.6-26 7-7.6 15.8-11.9 25.6-12.4l7.3-.3v14.8l-7 1.1q-17.1 2.7-19.8 17.4c-1.8 9.8 2.2 19.5 10 24.7 5.6 3.6 15.1 4.2 21.2 1.2 5.1-2.4 10.7-8.7 12.5-13.9.7-2.3 1.1-15.4 1.1-41.1 0-20.7.3-38 .7-38.4s3.9-.5 7.8-.4l7 .3z"/>
+                <path d="M544 450v14h-15v-28h15z"/>
+                <path d="M333.5 473.1c10.9 4.1 19.9 14.3 23 26 1.1 3.9 1.5 11.4 1.5 26.6V547h-16v-20.3c0-23.3-.9-28.4-6.2-33.4-5-4.7-9-6.3-15.8-6.3-6.9 0-11 1.4-15.8 5.5-4.4 3.7-6.1 7.3-6.9 14.5l-.6 6.1-7.6-.3-7.6-.3-.3-3c-.5-4 1.6-13 4-17.9 3.1-6.1 11.5-14.3 17.5-17.1 9.4-4.5 21-5 30.8-1.4"/>
+                <path d="M543.8 470.9c.1.1.2 17.2.2 38.1v38h-15v-77.2l7.3.5c3.9.3 7.3.6 7.5.6"/>
+                <path d="M272 478.5v7.5h-3c-5.6 0-13.1 2.2-16.1 4.7-1.6 1.4-4 4.4-5.2 6.7-2 3.8-2.2 5.6-2.3 26.6l-.2 22.5-7.7.3-7.7.3.4-25.3c.3-25.2.3-25.3 3-30.8 6.3-12.7 17.8-19.9 32.1-20h6.7z"/>
+                <path d="M416.4 474c8 3.1 17.4 12.5 20.7 20.6 2.2 5.5 2.4 7.4 2.7 29.1l.3 23.3H425l-.1-17.8c0-9.7-.2-19.7-.4-22.1-.5-6.2-4.4-13.1-9.4-16.6-3.7-2.6-5.3-3-11.9-3.3-7.3-.4-7.9-.2-12.7 3-6.8 4.6-10.6 11-10.6 17.9 0 7.1 1.2 10 6.7 15.9 4.8 5.1 11.1 8 17.6 8h2.9l-.3 7.2-.3 7.3-7-.1c-13-.1-25.4-8.4-31.8-21.3-2.9-6-3.2-7.4-3.2-16.1 0-8.8.3-10.1 3.4-16.4 5.1-10.4 14.2-18.1 24.5-20.7 5.6-1.4 17.7-.4 24 2.1"/>
+                <path d="M576.7 473.7c1.9.9 4.7 3.4 6.1 5.6 2.4 3.6 2.7 5.1 2.7 12.2 0 7.2-.3 8.6-2.7 12.2-1.5 2.3-4.1 4.7-5.7 5.4-1.7.8-3.1 1.7-3.1 2 0 .4 2.8 8.2 6.1 17.4 4.9 13.4 5.9 16.9 4.8 17.6-.9.5-1.8.3-2.5-.4-.6-.7-3.7-8.7-7-18l-5.9-16.7H557v17.4c0 14-.3 17.5-1.4 17.9-.8.3-1.7.3-2 0-.3-.4-.6-17.2-.6-37.5V472h10.1c7.3 0 11.1.5 13.6 1.7"/>
+              </g>
+            </svg>
+        </a>
+        <nav class="nav-links">
+            <a href="#nosotros" class="nav-link">Nosotros</a>
+            <a href="#carta" class="nav-link">La Carta</a>
+            <a href="#espacio" class="nav-link">El Espacio</a>
+            <a href="#contacto" class="nav-link">Contacto</a>
+        </nav>
+        <a href="tel:960067070" class="nav-reservar">
+            <span class="dot-live"></span>
+            Reservar mesa
+        </a>
+        <button class="burger" id="burger" aria-label="Menú">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+
+<!-- MOBILE MENU -->
+<div class="mob-menu" id="mobMenu">
+    <div class="mob-menu-bg"></div>
+    <nav class="mob-nav">
+        <a href="#nosotros" class="mob-link">Nosotros</a>
+        <a href="#carta" class="mob-link">La Carta</a>
+        <a href="#espacio" class="mob-link">El Espacio</a>
+        <a href="#contacto" class="mob-link">Contacto</a>
+    </nav>
+    <div class="mob-info">
+        <a href="tel:960067070" class="mob-tel">960 06 70 70</a>
+        <p>Carrer de Gaietà Gómez España, 93<br>Alzira, Valencia</p>
+        <p class="mob-horario">Mar – Sáb · 9:00 – 17:00 · Dom y Lun Cerrado</p>
+    </div>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+    <div class="hero-bg">
+        <div class="moss-wall"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-vignette"></div>
+    </div>
+    <div class="hero-content">
+        <div class="hero-eyebrow reveal">
+            <span class="eyebrow-line"></span>
+            <span>Alzira, Valencia</span>
+            <span class="eyebrow-line"></span>
+        </div>
+        <h1 class="hero-title">
+            <span class="ht-line reveal" style="--d:0.1s">
+                <em>Sabor</em>
+            </span>
+            <span class="ht-line ht-outline reveal" style="--d:0.25s">Qualitat</span>
+            <span class="ht-line reveal" style="--d:0.4s">
+                <em class="ht-script">Tradició</em>
+            </span>
+        </h1>
+        <p class="hero-desc reveal" style="--d:0.55s">
+            Cocina mediterránea de autor. Carnes a la brasa,<br>bocadillos premium y producto local de temporada.
+        </p>
+        <div class="hero-actions reveal" style="--d:0.7s">
+            <a href="tel:960067070" class="btn-primary">
+                <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 3h4l2 5-2.5 1.5a11 11 0 005 5L12 12l5 2v4a2 2 0 01-2 2A18 18 0 012 3z"/></svg>
+                Llamar ahora
+            </a>
+            <a href="#carta" class="btn-secondary">Ver la carta →</a>
+        </div>
+
+        <div class="hero-badges reveal" style="--d:0.85s">
+            <a href="https://maps.app.goo.gl/ySXZZhMqGX2YyR268" target="_blank" rel="noopener" class="badge-reviews-link" title="Ver reseñas en Google Maps">
+                <div class="badge">
+                    <span class="badge-num">4.6</span>
+                    <span class="badge-stars">★★★★★</span>
+                    <span class="badge-txt">Google</span>
+                    <span class="badge-reviews-tooltip">Ver reseñas →</span>
+                </div>
+                <div class="badge-sep"></div>
+                <div class="badge">
+                    <span class="badge-num">408</span>
+                    <span class="badge-txt">Reseñas</span>
+                </div>
+            </a>
+            <div class="badge-sep"></div>
+            <div class="badge">
+                <span class="badge-num">20–30€</span>
+                <span class="badge-txt">Por persona</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="hero-scroll-hint">
+        <div class="scroll-bar"></div>
+        <span>scroll</span>
+    </div>
+
+    <div class="hero-img-float reveal" style="--d:0.6s">
+        <img src="assets/6.png" alt="Interior Arnadi Restaurant">
+        <div class="hero-img-caption">
+            <span class="caption-dot"></span>
+            Nuestro restaurante · Alzira
+        </div>
+    </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker">
+    <div class="ticker-track">
+        <span>Producto local</span><span class="tick-dot">◆</span>
+        <span>Carnes a la brasa</span><span class="tick-dot">◆</span>
+        <span>Bocadillos premium</span><span class="tick-dot">◆</span>
+        <span>Borreguet d'Or 2024 &amp; 2025</span><span class="tick-dot">◆</span>
+        <span>Alzira · Valencia</span><span class="tick-dot">◆</span>
+        <span>Temporada</span><span class="tick-dot">◆</span>
+        <span>Producto local</span><span class="tick-dot">◆</span>
+        <span>Carnes a la brasa</span><span class="tick-dot">◆</span>
+        <span>Bocadillos premium</span><span class="tick-dot">◆</span>
+        <span>Borreguet d'Or 2024 &amp; 2025</span><span class="tick-dot">◆</span>
+        <span>Alzira · Valencia</span><span class="tick-dot">◆</span>
+        <span>Temporada</span><span class="tick-dot">◆</span>
+    </div>
+</div>
+
+<!-- NOSOTROS -->
+<section class="section nosotros" id="nosotros">
+    <div class="container">
+        <div class="nos-grid">
+            <div class="nos-photos">
+                <div class="nos-photo nos-photo-main scroll-reveal">
+                    <img src="assets/2.png" alt="Interior del restaurante Arnadi" loading="lazy">
+                </div>
+                <div class="nos-photo nos-photo-sec scroll-reveal" style="--di:0.2s">
+                    <img src="assets/4.png" alt="Comedor Arnadi Restaurant" loading="lazy">
+                </div>
+                <div class="nos-award scroll-reveal" style="--di:0.35s">
+                    <div class="award-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+                            <path d="M8 21h8"/>
+                            <path d="M12 17v4"/>
+                            <path d="M17 3H7v9a5 5 0 0010 0V3z"/>
+                            <path d="M7 5H5a2 2 0 00-2 2v1a4 4 0 004 4h.5"/>
+                            <path d="M17 5h2a2 2 0 012 2v1a4 4 0 01-4 4h-.5"/>
+                        </svg>
+                    </div>
+                    <p>Borreguet d'Or</p>
+                    <span>1ª Premio · 2024 &amp; 2025</span>
+                </div>
+            </div>
+            <div class="nos-text">
+                <span class="section-label scroll-reveal">01 — Nuestra historia</span>
+                <h2 class="section-title scroll-reveal">
+                    Un restaurante<br>que <em>te recibe</em><br>como en casa
+                </h2>
+                <p class="nos-lead scroll-reveal">
+                    Arnadi Restaurant nació en Alzira con una idea clara: cocina mediterránea honesta, 
+                    con producto local de primera calidad y técnicas que sorprenden sin perder la esencia.
+                </p>
+                <p class="nos-body scroll-reveal">
+                    Cada plato lleva la firma de Cristian Mínguez y el trabajo de un equipo 
+                    que cree que comer bien es una forma de vivir mejor. No seguimos modas — 
+                    interpretamos la tradición con criterio propio.
+                </p>
+                <div class="nos-valores scroll-reveal">
+                    <div class="valor">
+                        <div class="valor-ico">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/><path d="M12 6v6l4 2"/></svg>
+                        </div>
+                        <span>De temporada</span>
+                    </div>
+                    <div class="valor">
+                        <div class="valor-ico">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 22c-4-4-8-7.5-8-12a8 8 0 0116 0c0 4.5-4 8-8 12z"/><path d="M12 10a2 2 0 100-4 2 2 0 000 4z"/><path d="M8 18s1-2 4-2 4 2 4 2"/></svg>
+                        </div>
+                        <span>Proximitat</span>
+                    </div>
+                    <div class="valor">
+                        <div class="valor-ico">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 20h9M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+                        </div>
+                        <span>Creatividad</span>
+                    </div>
+                    <div class="valor">
+                        <div class="valor-ico">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+                        </div>
+                        <span>Con amor</span>
+                    </div>
+                </div>
+                <a href="#carta" class="btn-outline scroll-reveal">Explorar la carta →</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- GALERÍA MEDIA -->
+<section class="galeria-strip">
+    <div class="gal-track">
+        <div class="gal-item"><img src="assets/1.png" alt="Arnadi Restaurant" loading="lazy"></div>
+        <div class="gal-item"><img src="assets/3.png" alt="Fachada Arnadi" loading="lazy"></div>
+        <div class="gal-item"><img src="assets/5.png" alt="Sala Arnadi Restaurant" loading="lazy"></div>
+        <div class="gal-item"><img src="assets/2.png" alt="Comedor Arnadi" loading="lazy"></div>
+        <div class="gal-item"><img src="assets/4.png" alt="Mesas Arnadi" loading="lazy"></div>
+        <div class="gal-item"><img src="assets/6.png" alt="Espacio interior Arnadi" loading="lazy"></div>
+        <!-- Duplicado para loop -->
+        <div class="gal-item"><img src="assets/1.png" alt="Arnadi Restaurant" loading="lazy"></div>
+        <div class="gal-item"><img src="assets/3.png" alt="Fachada Arnadi" loading="lazy"></div>
+        <div class="gal-item"><img src="assets/5.png" alt="Sala Arnadi Restaurant" loading="lazy"></div>
+    </div>
+</section>
+
+<!-- CARTA INTERACTIVA -->
+<section class="section carta" id="carta">
+    <div class="container">
+        <div class="carta-header scroll-reveal">
+            <span class="section-label">02 — Nuestra carta</span>
+            <h2 class="section-title">
+                La <em>carta</em><br>de Arnadi
+            </h2>
+            <p class="carta-sub">
+                Selección artesanal de platos · Actualizada según temporada
+            </p>
+        </div>
+
+        <!-- FILTROS -->
+        <div class="carta-filtros scroll-reveal">
+            <button class="filtro active" data-cat="todos">Todos</button>
+            <button class="filtro" data-cat="entrantes">Entrantes</button>
+            <button class="filtro" data-cat="ensaladas">Ensaladas</button>
+            <button class="filtro" data-cat="bocadillos">Bocadillos</button>
+            <button class="filtro" data-cat="premium">Premium</button>
+            <button class="filtro" data-cat="pescados">Pescados</button>
+            <button class="filtro" data-cat="carnes">Carnes</button>
+            <button class="filtro" data-cat="postres">Postres</button>
+        </div>
+
+        <!-- GRID DE PLATOS -->
+        <div class="platos-grid" id="platosGrid">
+
+            <!-- ENTRANTES -->
+            <article class="plato scroll-reveal" data-cat="entrantes">
+                <div class="plato-top"><span class="plato-cat">Entrante</span><span class="plato-precio">5'50€</span></div>
+                <h3 class="plato-nombre">Pan tostado con tomate y ajoaceite</h3>
+                <p class="plato-desc">La base de nuestra cocina. Pan de calidad con tomate fresco y aceite artesanal.</p>
+            </article>
+            <article class="plato scroll-reveal" data-cat="entrantes">
+                <div class="plato-top"><span class="plato-cat">Entrante</span><span class="plato-precio">16€</span></div>
+                <h3 class="plato-nombre">Jamón ibérico y queso al romero</h3>
+                <p class="plato-desc">Selección de jamón ibérico acompañado de queso curado al romero.</p>
+            </article>
+            <article class="plato scroll-reveal" data-cat="entrantes">
+                <div class="plato-top"><span class="plato-cat">Entrante</span><span class="plato-precio">6'50€</span></div>
+                <h3 class="plato-nombre">Bravas Arnadí</h3>
+                <p class="plato-desc">Nuestra versión de las bravas. Crujientes por fuera, suaves por dentro, con salsa Arnadí.</p>
+            </article>
+            <article class="plato scroll-reveal" data-cat="entrantes">
+                <div class="plato-top"><span class="plato-cat">Entrante</span><span class="plato-precio">13€</span></div>
+                <h3 class="plato-nombre">Patatas con cremoso de parmesano</h3>
+                <p class="plato-desc">Huevo a baja temperatura, cebolla crujiente y foie curado. Combinación irresistible.</p>
+            </article>
+            <article class="plato scroll-reveal" data-cat="entrantes">
+                <div class="plato-top"><span class="plato-cat">Entrante</span><span class="plato-precio">13€</span></div>
+                <h3 class="plato-nombre">Patatas pulled pork barbacoa</h3>
+                <p class="plato-desc">Con cheddar, cebolla crispy y huevo frito. El capricho perfecto.</p>
+            </article>
+            <article class="plato scroll-reveal" data-cat="entrantes">
+                <div class="plato-top"><span class="plato-cat">Entrante</span><span class="plato-precio">7€</span></div>
+                <h3 class="plato-nombre">Morro crujiente</h3>
+                <p class="plato-desc">Con mayonesa de kimchi y polvo de maíz. Textura y sabor en cada bocado.</p>
+            </article>
+            <article class="plato scroll-reveal" data-cat="entrantes">
+                <div class="plato-top"><span class="plato-cat">Entrante</span><span class="plato-precio">12€</span></div>
+                <h3 class="plato-nombre">Calamar a la romana con salsa Mery</h3>
+                <p class="plato-desc">Con queso feta. Calamar tierno con nuestro rebozado especial.</p>
+            </article>
+            <article class="plato scroll-reveal" data-cat="entrantes">
+                <div class="plato-top"><span class="plato-cat">Entrante</span><span class="plato-precio">15€</span></div>
+                <h3 class="plato-nombre">Calamarcitos en dos texturas</h3>
+                <p class="plato-desc">Con parmentier de boniato y foie. Plato de autor con producto local.</p>
+            </article>
+            <article class="plato scroll-reveal" data-cat="entrantes">
+                <div class="plato-top"><span class="plato-cat">Entrante</span><span class="plato-precio">10€</span></div>
+                <h3 class="plato-nombre">Gambas texturizadas</h3>
+                <p class="plato-desc">Con mayonesa de kimchi. El mar interpretado con técnica contemporánea.</p>
+            </article>
+            <article class="plato scroll-reveal" data-cat="entrantes">
+                <div class="plato-top"><span class="plato-cat">Entrante</span><span class="plato-precio">2€/u</span></div>
+                <h3 class="plato-nombre">Crujiente de rabo de toro</h3>
+                <p class="plato-desc">Con reducción de Oporto. Pequeño bocado con mucha historia.</p>
+            </article>
+            <article class="plato scroll-reveal" data-cat="entrantes">
+                <div class="plato-top"><span class="plato-cat">Entrante</span><span class="plato-precio">2€/u</span></div>
+                <h3 class="plato-nombre">Croquetas de carrillada</h3>
+                <p class="plato-desc">Con mayonesa PX. Receta de la casa, elaboradas artesanalmente cada día.</p>
+            </article>
+            <article class="plato scroll-reveal" data-cat="entrantes">
+                <div class="plato-top"><span class="plato-cat">Entrante</span><span class="plato-precio">2'20€/u</span></div>
+                <h3 class="plato-nombre">Croquetas de cecina y manzana</h3>
+                <p class="plato-desc">La fusión perfecta entre el sabor curado de la cecina y el dulzor de la manzana.</p>
+            </article>
+            <article class="plato scroll-reveal" data-cat="entrantes">
+                <div class="plato-top"><span class="plato-cat">Entrante</span><span class="plato-precio">1'80€/u</span></div>
+                <h3 class="plato-nombre">Croquetas de chipirón en su tinta</h3>
+                <p class="plato-desc">Con mayonesa de wasabi. Mar y técnica en un solo bocado.</p>
+            </article>
+            <article class="plato scroll-reveal" data-cat="entrantes">
+                <div class="plato-top"><span class="plato-cat">Entrante</span><span class="plato-precio">6'90€</span></div>
+                <h3 class="plato-nombre">Torrezno de Soria</h3>
+                <p class="plato-desc">Sobre parmentier de pimentón ahumado, salsa Mery y cacahuete tostado.</p>
+            </article>
+            <article class="plato scroll-reveal" data-cat="entrantes">
+                <div class="plato-top"><span class="plato-cat">Entrante</span><span class="plato-precio">10€</span></div>
+                <h3 class="plato-nombre">Camembert frito</h3>
+                <p class="plato-desc">Con coulis de frutos rojos. Clásico reimaginado con nuestra técnica de fritura.</p>
+            </article>
+            <article class="plato scroll-reveal" data-cat="entrantes">
+                <div class="plato-top"><span class="plato-cat">Entrante</span><span class="plato-precio">10€</span></div>
+                <h3 class="plato-nombre">Ensalada valenciana</h3>
+                <p class="plato-desc">Tomate valenciano, ventresca de atún y encurtidos. Frescura del mediterráneo.</p>
+            </article>
+
+            <!-- ENSALADAS -->
+            <article class="plato scroll-reveal" data-cat="ensaladas">
+                <div class="plato-top"><span class="plato-cat">Ensalada</span><span class="plato-precio">13'5€</span></div>
+                <h3 class="plato-nombre">Ensalada de ahumados</h3>
+                <p class="plato-desc">Con tomate valenciano de temporada. Selección de ahumados del mediterráneo.</p>
+            </article>
+            <article class="plato scroll-reveal" data-cat="ensaladas">
+                <div class="plato-top"><span class="plato-cat">Ensalada</span><span class="plato-precio">12€</span></div>
+                <h3 class="plato-nombre">Ensalada pollo crujiente</h3>
+                <p class="plato-desc">Con fritos, maíz y salsa mostaza y miel. Fresca y contundente a la vez.</p>
+            </article>
+            <article class="plato scroll-reveal" data-cat="ensaladas">
+                <div class="plato-top"><span class="plato-cat">Ensalada</span><span class="plato-precio">14€</span></div>
+                <h3 class="plato-nombre">Ensalada de pato</h3>
+                <p class="plato-desc">Con frutos rojos y queso camembert. Elegancia en cada hoja.</p>
+            </article>
+
+            <!-- BOCADILLOS -->
+            <article class="plato scroll-reveal" data-cat="bocadillos">
+                <div class="plato-top"><span class="plato-cat">Bocadillo</span><span class="plato-precio">9€</span></div>
+                <h3 class="plato-nombre">Jamón ibérico</h3>
+                <p class="plato-desc">El clásico de siempre. Incluye bebida, aceitunas, cacahuetes y café.</p>
+            </article>
+            <article class="plato scroll-reveal" data-cat="bocadillos">
+                <div class="plato-top"><span class="plato-cat">Bocadillo</span><span class="plato-precio">8€</span></div>
+                <h3 class="plato-nombre">Calamar a la romana con all i oli de membrillo</h3>
+                <p class="plato-desc">Crujiente y tierno, con el toque dulce del ali oli de membrillo.</p>
+            </article>
+            <article class="plato scroll-reveal" data-cat="bocadillos">
+                <div class="plato-top"><span class="plato-cat">Bocadillo</span><span class="plato-precio">12€</span></div>
+                <h3 class="plato-nombre">Sepieta de playa</h3>
+                <p class="plato-desc">Sepia de playa a la plancha. Sabor a mar puro en cada mordisco.</p>
+            </article>
+            <article class="plato scroll-reveal" data-cat="bocadillos">
+                <div class="plato-top"><span class="plato-cat">Bocadillo</span><span class="plato-precio">11€</span></div>
+                <h3 class="plato-nombre">Secreto a la brasa con roquefort y cecina</h3>
+                <p class="plato-desc">Secreto de cerdo a la brasa con salsa roquefort y cecina de León. Potente y memorable.</p>
+            </article>
+            <article class="plato scroll-reveal" data-cat="bocadillos">
+                <div class="plato-top"><span class="plato-cat">Bocadillo</span><span class="plato-precio">11€</span></div>
+                <h3 class="plato-nombre">Secreto a la brasa con cheddar</h3>
+                <p class="plato-desc">Secreto de cerdo, salsa cheddar, bacon y cebolla caramelizada. El combo perfecto.</p>
+            </article>
+            <article class="plato scroll-reveal" data-cat="bocadillos">
+                <div class="plato-top"><span class="plato-cat">Bocadillo</span><span class="plato-precio">13€</span></div>
+                <h3 class="plato-nombre">Brascada de entrecot, jamón y cebolla pochada</h3>
+                <p class="plato-desc">Entrecot a la brasa con jamón ibérico y cebolla pochada. El rey de la barra.</p>
+            </article>
+            <article class="plato scroll-reveal" data-cat="bocadillos">
+                <div class="plato-top"><span class="plato-cat">Bocadillo</span><span class="plato-precio">11€</span></div>
+                <h3 class="plato-nombre">Contramuslo de pollo con parmesano</h3>
+                <p class="plato-desc">Lechuga, bacon, salsa parmesano y cebolla crispy. Sabroso y equilibrado.</p>
+            </article>
+            <article class="plato scroll-reveal" data-cat="bocadillos">
+                <div class="plato-top"><span class="plato-cat">Bocadillo</span><span class="plato-precio">10€</span></div>
+                <h3 class="plato-nombre">Pechuga crujiente con salsa rosa</h3>
+                <p class="plato-desc">Pechuga de pollo crujiente, salsa rosa, bacon y pimientos del padrón.</p>
+            </article>
+            <article class="plato scroll-reveal" data-cat="bocadillos">
+                <div class="plato-top"><span class="plato-cat">Bocadillo</span><span class="plato-precio">11'50€</span></div>
+                <h3 class="plato-nombre">Pechuga crujiente con sobrasada</h3>
+                <p class="plato-desc">Sobrasada, cremoso de queso ahumado y bacon caramelizado. Sabores mediterráneos.</p>
+            </article>
+
+            <!-- PREMIUM -->
+            <article class="plato plato-premium scroll-reveal" data-cat="premium">
+                <div class="premium-badge">
+                    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" width="12" height="12"><polygon points="8,1 10,6 15,6 11,9.5 12.5,15 8,11.5 3.5,15 5,9.5 1,6 6,6"/></svg>
+                    Premium
+                </div>
+                <div class="plato-top"><span class="plato-cat">Premium</span><span class="plato-precio">12'50€</span></div>
+                <h3 class="plato-nombre">Figatell</h3>
+                <p class="plato-desc">Figatell a la brasa, salsa Emmy, queso ahumado, pepinillo encurtido al eneldo y cacahuetes a la miel.</p>
+            </article>
+            <article class="plato plato-premium scroll-reveal" data-cat="premium">
+                <div class="premium-badge">
+                    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" width="12" height="12"><polygon points="8,1 10,6 15,6 11,9.5 12.5,15 8,11.5 3.5,15 5,9.5 1,6 6,6"/></svg>
+                    Premium
+                </div>
+                <div class="plato-top"><span class="plato-cat">Premium</span><span class="plato-precio">12€</span></div>
+                <h3 class="plato-nombre">Milanesa</h3>
+                <p class="plato-desc">Milanesa de pollo, mayonesa de kimchi, mezclum, pimiento rojo encurtido, huevo y salsa chimichurri.</p>
+            </article>
+            <article class="plato plato-premium scroll-reveal" data-cat="premium">
+                <div class="premium-badge">
+                    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" width="12" height="12"><polygon points="8,1 10,6 15,6 11,9.5 12.5,15 8,11.5 3.5,15 5,9.5 1,6 6,6"/></svg>
+                    Premium
+                </div>
+                <div class="plato-top"><span class="plato-cat">Premium</span><span class="plato-precio">13'50€</span></div>
+                <h3 class="plato-nombre">Ragout</h3>
+                <p class="plato-desc">Ternera deshilachada al vino tinto, queso al romero, pepinillo encurtido y cebolla crispy.</p>
+            </article>
+            <article class="plato plato-premium scroll-reveal" data-cat="premium">
+                <div class="premium-badge">
+                    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" width="12" height="12"><polygon points="8,1 10,6 15,6 11,9.5 12.5,15 8,11.5 3.5,15 5,9.5 1,6 6,6"/></svg>
+                    Premium
+                </div>
+                <div class="plato-top"><span class="plato-cat">Premium</span><span class="plato-precio">12'50€</span></div>
+                <h3 class="plato-nombre">Mogote</h3>
+                <p class="plato-desc">Mogote ibérico, allioli de manzana, rúcula, queso azul, confitura de cebollitas francesas al PX y patata paja.</p>
+            </article>
+            <article class="plato plato-premium scroll-reveal" data-cat="premium">
+                <div class="premium-badge">
+                    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" width="12" height="12">
+                        <path d="M5 14h6M8 11v3"/>
+                        <path d="M11 2H5v6a3 3 0 006 0V2z"/>
+                        <path d="M5 3H3a1 1 0 00-1 1v.5a2.5 2.5 0 002.5 2.5H5"/>
+                        <path d="M11 3h2a1 1 0 011 1v.5A2.5 2.5 0 0111.5 7H11"/>
+                    </svg>
+                    Borreguet d'Or 2024
+                </div>
+                <div class="plato-top"><span class="plato-cat">Premio</span><span class="plato-precio">13€</span></div>
+                <h3 class="plato-nombre">Borreguet d'Or 2024</h3>
+                <p class="plato-desc">Sepieta de playa, mahonesa de soja, cebolla caramelizada, huevo y ralladura de foie curado. 1º Premio 2024.</p>
+            </article>
+            <article class="plato plato-premium scroll-reveal" data-cat="premium">
+                <div class="premium-badge">
+                    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" width="12" height="12">
+                        <path d="M5 14h6M8 11v3"/>
+                        <path d="M11 2H5v6a3 3 0 006 0V2z"/>
+                        <path d="M5 3H3a1 1 0 00-1 1v.5a2.5 2.5 0 002.5 2.5H5"/>
+                        <path d="M11 3h2a1 1 0 011 1v.5A2.5 2.5 0 0111.5 7H11"/>
+                    </svg>
+                    Borreguet d'Or 2025
+                </div>
+                <div class="plato-top"><span class="plato-cat">Premio</span><span class="plato-precio">12€</span></div>
+                <h3 class="plato-nombre">Borreguet d'Or 2025</h3>
+                <p class="plato-desc">Pollo a la brasa, cremoso de parmesano, cherrys confitados, polvo de maíz y reducción de vino y soja. 1º Premio 2025.</p>
+            </article>
+
+            <!-- PESCADOS -->
+            <article class="plato scroll-reveal" data-cat="pescados">
+                <div class="plato-top"><span class="plato-cat">Pescado</span><span class="plato-precio">16€</span></div>
+                <h3 class="plato-nombre">Bacalao a baja temperatura</h3>
+                <p class="plato-desc">Sobre crema de patata y ajo negro. Técnica y producto de primera.</p>
+            </article>
+            <article class="plato scroll-reveal" data-cat="pescados">
+                <div class="plato-top"><span class="plato-cat">Pescado</span><span class="plato-precio">14€</span></div>
+                <h3 class="plato-nombre">Merluza</h3>
+                <p class="plato-desc">Sobre americana de gamba arrocera y Ricard. Mar profundo en cada cucharada.</p>
+            </article>
+            <article class="plato scroll-reveal" data-cat="pescados">
+                <div class="plato-top"><span class="plato-cat">Pescado</span><span class="plato-precio">13€</span></div>
+                <h3 class="plato-nombre">Sepietas de playa</h3>
+                <p class="plato-desc">Con mayonesa amostazada con limón y eneldo. Frescura costera en tu mesa.</p>
+            </article>
+
+            <!-- CARNES -->
+            <article class="plato scroll-reveal" data-cat="carnes">
+                <div class="plato-top"><span class="plato-cat">Carne</span><span class="plato-precio">20€</span></div>
+                <h3 class="plato-nombre">Entrecot de lomo alto madurado</h3>
+                <p class="plato-desc">300g de vaca madurada. La pieza principal para los amantes de la carne.</p>
+            </article>
+            <article class="plato scroll-reveal" data-cat="carnes">
+                <div class="plato-top"><span class="plato-cat">Carne</span><span class="plato-precio">S/peso</span></div>
+                <h3 class="plato-nombre">Chuletón madurado</h3>
+                <p class="plato-desc">A la brasa, según peso. Para compartir y disfrutar sin prisa.</p>
+            </article>
+            <article class="plato scroll-reveal" data-cat="carnes">
+                <div class="plato-top"><span class="plato-cat">Carne</span><span class="plato-precio">15€</span></div>
+                <h3 class="plato-nombre">Carrillada de ternera</h3>
+                <p class="plato-desc">Con salsa de setas y shimeji salteado. Melosa y llena de carácter.</p>
+            </article>
+            <article class="plato scroll-reveal" data-cat="carnes">
+                <div class="plato-top"><span class="plato-cat">Carne</span><span class="plato-precio">22€</span></div>
+                <h3 class="plato-nombre">Solomillo</h3>
+                <p class="plato-desc">Con reducción de oporto y lascas de foie curado. Elegancia pura.</p>
+            </article>
+            <article class="plato scroll-reveal" data-cat="carnes">
+                <div class="plato-top"><span class="plato-cat">Carne</span><span class="plato-precio">12€</span></div>
+                <h3 class="plato-nombre">Burger foie</h3>
+                <p class="plato-desc">Con mayonesa de hierbas, cebollitas PX y foie. La hamburguesa que no olvidarás.</p>
+            </article>
+            <article class="plato scroll-reveal" data-cat="carnes">
+                <div class="plato-top"><span class="plato-cat">Carne</span><span class="plato-precio">12€</span></div>
+                <h3 class="plato-nombre">Burger Jack Daniel's</h3>
+                <p class="plato-desc">Con salsa bourbon, queso cheddar, cebolla crujiente y pepinillo.</p>
+            </article>
+            <article class="plato scroll-reveal" data-cat="carnes">
+                <div class="plato-top"><span class="plato-cat">Carne</span><span class="plato-precio">12€</span></div>
+                <h3 class="plato-nombre">Costillar al kamado</h3>
+                <p class="plato-desc">Con sweet chilli BBC y pimientos del padrón. Cocción lenta, sabor infinito.</p>
+            </article>
+
+            <!-- POSTRES -->
+            <article class="plato scroll-reveal" data-cat="postres">
+                <div class="plato-top"><span class="plato-cat">Postre</span><span class="plato-precio">6€</span></div>
+                <h3 class="plato-nombre">Brownie de chocolate</h3>
+                <p class="plato-desc">Receta de la casa. Denso, húmedo y con el punto justo de chocolate.</p>
+            </article>
+            <article class="plato scroll-reveal" data-cat="postres">
+                <div class="plato-top"><span class="plato-cat">Postre</span><span class="plato-precio">6€</span></div>
+                <h3 class="plato-nombre">Couland de chocolate blanco</h3>
+                <p class="plato-desc">Volcán de chocolate blanco. Fondant con corazón líquido y cremoso.</p>
+            </article>
+            <article class="plato scroll-reveal" data-cat="postres">
+                <div class="plato-top"><span class="plato-cat">Postre</span><span class="plato-precio">6€</span></div>
+                <h3 class="plato-nombre">Couland de chocolate negro</h3>
+                <p class="plato-desc">Volcán de chocolate negro. Intenso, oscuro y perfectamente fundente.</p>
+            </article>
+            <article class="plato scroll-reveal" data-cat="postres">
+                <div class="plato-top"><span class="plato-cat">Postre</span><span class="plato-precio">6€</span></div>
+                <h3 class="plato-nombre">Nuestra tarta de queso</h3>
+                <p class="plato-desc">Elaborada en casa. La tarta de queso que se ha ganado un lugar en el corazón de Alzira.</p>
+            </article>
+
+        </div><!-- /platos-grid -->
+
+        <!-- Botón "ver más platos" — sólo en vista "Todos" -->
+        <div class="carta-mas" id="cartaMas">
+            <button class="carta-mas-btn" id="cartaMasBtn">
+                <span class="carta-mas-icon">+</span>
+                Ver más platos
+            </button>
+        </div>
+
+        <div class="carta-nota scroll-reveal">
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" width="18"><circle cx="10" cy="10" r="8"/><path d="M10 6v5l3 2"/></svg>
+            <span>El almuerzo incluye bebida, bocadillo, aceitunas, cacahuetes y café (Cremàt +0'90€) · Carta de temporada sujeta a cambios</span>
+        </div>
+
+    </div>
+</section>
+
+<!-- ESPACIO -->
+<section class="section espacio" id="espacio">
+    <div class="container">
+        <div class="espacio-inner">
+            <div class="espacio-texto">
+                <span class="section-label scroll-reveal">03 — El espacio</span>
+                <h2 class="section-title scroll-reveal">
+                    Un rincón<br>que <em>enamora</em>
+                </h2>
+                <p class="espacio-lead scroll-reveal">
+                    Entra y descubre un espacio diseñado con mimo, donde cada detalle está pensado 
+                    para que te sientas a gusto desde el primer momento — con materiales naturales, 
+                    luz cálida y una atmósfera que invita a quedarse.
+                </p>
+
+                <div class="espacio-features scroll-reveal">
+                    <div class="esp-feat">
+                        <span class="esp-num">I</span>
+                        <div>
+                            <h4>Decoración singular</h4>
+                            <p>Elementos naturales y artesanales que definen la personalidad del espacio.</p>
+                        </div>
+                    </div>
+                    <div class="esp-feat">
+                        <span class="esp-num">II</span>
+                        <div>
+                            <h4>Espacios versátiles</h4>
+                            <p>Zona de barra, comedor y sala para grupos y celebraciones privadas.</p>
+                        </div>
+                    </div>
+                    <div class="esp-feat">
+                        <span class="esp-num">III</span>
+                        <div>
+                            <h4>Ambiente cuidado</h4>
+                            <p>Iluminación cálida, manteles negros y detalles que marcan la diferencia.</p>
+                        </div>
+                    </div>
+                    <div class="esp-feat">
+                        <span class="esp-num">IV</span>
+                        <div>
+                            <h4>Equipo apasionado</h4>
+                            <p>Personas que hacen que cada visita sea memorable desde el primer momento.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <blockquote class="espacio-quote scroll-reveal">
+                    <em>"sabor · Qualitat · tradició"</em>
+                    <cite>— Espíritu Arnadí</cite>
+                </blockquote>
+            </div>
+
+            <div class="espacio-galeria scroll-reveal" style="--di:0.2s">
+                <div class="eg-main">
+                    <img src="assets/1.png" alt="Interior Arnadi Restaurant" loading="lazy">
+                </div>
+                <div class="eg-grid">
+                    <img src="assets/5.png" alt="Sala Arnadi" loading="lazy">
+                    <img src="assets/4.png" alt="Mesas Arnadi" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="section contacto" id="contacto">
+    <div class="container">
+        <div class="contacto-grid">
+            <div class="contacto-info">
+                <span class="section-label scroll-reveal">04 — Encuéntranos</span>
+                <h2 class="section-title scroll-reveal">Visítanos<br>en <em>Alzira</em></h2>
+
+                <div class="info-bloque scroll-reveal">
+                    <div class="info-icono">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" width="20"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    </div>
+                    <div>
+                        <span class="info-label">Dirección</span>
+                        <address>Carrer de Gaietà Gómez España, 93<br>46600 Alzira, Valencia</address>
+                        <a href="https://maps.app.goo.gl/ySXZZhMqGX2YyR268" target="_blank" rel="noopener" class="info-link">Ver en Google Maps →</a>
+                    </div>
+                </div>
+
+                <div class="info-bloque scroll-reveal">
+                    <div class="info-icono">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" width="20"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                    </div>
+                    <div>
+                        <span class="info-label">Horario</span>
+                        <!-- SLOT MACHINE de horario -->
+                        <div class="horario-slot">
+                        <div class="slot-viewport">
+                        <div class="slot-indicator"></div>
+                        <div class="slot-reel" id="horarioReel">
+                        <div class="slot-row open"><span>Martes</span><span>9:00 – 17:00</span></div>
+                        <div class="slot-row open"><span>Miércoles</span><span>9:00 – 17:00</span></div>
+                        <div class="slot-row open"><span>Jueves</span><span>9:00 – 17:00</span></div>
+                        <div class="slot-row open"><span>Viernes</span><span>9:00 – 17:00</span></div>
+                        <div class="slot-row open"><span>Sábado</span><span>9:00 – 17:00</span></div>
+                <div class="slot-row closed"><span>Domingo</span><span>Cerrado</span></div>
+                        <div class="slot-row closed"><span>Lunes</span><span>Cerrado</span></div>
+                        </div>
+                        <div class="slot-arrows">
+                            <button class="slot-arrow-btn slot-prev-btn" id="horarioPrev" aria-label="Día anterior">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="13" height="13"><polyline points="18 15 12 9 6 15"></polyline></svg>
+                        </button>
+                        <button class="slot-arrow-btn slot-next-btn" id="horarioNext" aria-label="Día siguiente">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="13" height="13"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                        </button>
+                        </div>
+                        </div>
+
+        </div>
+                    </div>
+                </div>
+
+                <div class="info-bloque scroll-reveal">
+                    <div class="info-icono">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" width="20"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.61 19.79 19.79 0 011 3.18 2 2 0 013 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                    </div>
+                    <div>
+                        <span class="info-label">Teléfono</span>
+                        <a href="tel:960067070" class="contact-tel">960 06 70 70</a>
+                        <a href="mailto:arnadialzira@gmail.com" class="contact-email">arnadialzira@gmail.com</a>
+                    </div>
+                </div>
+
+                <div class="contacto-redes scroll-reveal">
+                    <a href="https://www.instagram.com/arnadialzira2.0" target="_blank" rel="noopener" class="red-link">
+                        <svg viewBox="0 0 24 24" fill="currentColor" width="18"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                        @arnadialzira2.0
+                    </a>
+                    <a href="https://www.facebook.com/Arnadirestaurant" target="_blank" rel="noopener" class="red-link">
+                        <svg viewBox="0 0 24 24" fill="currentColor" width="18"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.437H7.078v-3.47h3.047V9.413c0-3.008 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.437c5.736-.9 10.124-5.864 10.124-11.854z"/></svg>
+                        Arnadirestaurant
+                    </a>
+                </div>
+            </div>
+
+            <div class="contacto-mapa scroll-reveal" style="--di:0.2s">
+                <div class="mapa-wrap">
+                    <iframe
+                        src="https://maps.google.com/maps?q=Carrer+de+Gaiet%C3%A0+G%C3%B3mez+Espa%C3%B1a+93+Alzira+Valencia&output=embed&hl=es&z=16"
+                        allowfullscreen loading="lazy" title="Arnadi Restaurant en el mapa">
+                    </iframe>
+                </div>
+                <div class="reserva-card scroll-reveal">
+                    <p class="rc-eyebrow">¿Nos vemos?</p>
+                    <p class="rc-title">Reserva ahora</p>
+                    <p class="rc-horario">Mar – Sáb · 9:00 – 17:00 · Dom y Lun Cerrado</p>
+                    <a href="tel:960067070" class="btn-primary btn-full">
+                        <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 3h4l2 5-2.5 1.5a11 11 0 005 5L12 12l5 2v4a2 2 0 01-2 2A18 18 0 012 3z"/></svg>
+                        960 06 70 70
+                    </a>
+                    <a href="mailto:arnadialzira@gmail.com" class="btn-outline btn-full">Enviarnos un email</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SCHEMA.ORG STRUCTURED DATA -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Arnadi Restaurant",
+  "description": "Cocina mediterránea de autor en Alzira, Valencia. Carnes a la brasa, bocadillos premium y producto local de temporada.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Carrer de Gaietà Gómez España, 93",
+    "addressLocality": "Alzira",
+    "addressRegion": "Valencia",
+    "postalCode": "46600",
+    "addressCountry": "ES"
+  },
+  "telephone": "+34960067070",
+  "email": "arnadialzira@gmail.com",
+  "url": "https://arnadirestaurant.com",
+  "servesCuisine": "Mediterránea",
+  "priceRange": "€€",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.6",
+    "reviewCount": "408"
+  },
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "09:00", "closes": "17:00"}
+  ]
+}
+</script>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-top">
+        <div class="footer-brand">
+            <a href="#inicio" class="footer-logo-link" aria-label="Arnadi Restaurant">
+              <svg class="footer-logo-svg" viewBox="120 440 780 130" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <g fill="#e8a855">
+                  <path d="M190.9 454.8c4 10.3 10.2 25.7 13.6 34.2 12.2 30 22.5 56 22.5 57 0 .6-3.5 1-8.3 1h-8.3l-5.7-14.3c-5.1-13-24.6-62.8-26.9-68.7-.8-2.2-1.7-.5-7.7 15-7.4 18.9-15.8 40.3-22.5 57l-4.2 10.5-8.7.3c-4.8.1-8.7.1-8.7-.2 0-.2 7.7-19.5 17.1-42.8 9.3-23.2 19.3-48 22.1-55.1l5.1-12.7h13.2z"/>
+                  <path d="M522.8 472.8c.3 38.8-.2 45.1-4.1 52.9-3.3 6.8-11 14-18.7 17.5-6 2.8-8 3.2-14.9 3.2-9.7 0-12.1-.5-19.4-4.4-7.2-3.8-12-9.1-16-17.6-2.8-5.9-3.2-7.6-3.2-15.6.1-11.4 2.6-18.3 9.6-26 7-7.6 15.8-11.9 25.6-12.4l7.3-.3v14.8l-7 1.1q-17.1 2.7-19.8 17.4c-1.8 9.8 2.2 19.5 10 24.7 5.6 3.6 15.1 4.2 21.2 1.2 5.1-2.4 10.7-8.7 12.5-13.9.7-2.3 1.1-15.4 1.1-41.1 0-20.7.3-38 .7-38.4s3.9-.5 7.8-.4l7 .3z"/>
+                  <path d="M544 450v14h-15v-28h15z"/>
+                  <path d="M333.5 473.1c10.9 4.1 19.9 14.3 23 26 1.1 3.9 1.5 11.4 1.5 26.6V547h-16v-20.3c0-23.3-.9-28.4-6.2-33.4-5-4.7-9-6.3-15.8-6.3-6.9 0-11 1.4-15.8 5.5-4.4 3.7-6.1 7.3-6.9 14.5l-.6 6.1-7.6-.3-7.6-.3-.3-3c-.5-4 1.6-13 4-17.9 3.1-6.1 11.5-14.3 17.5-17.1 9.4-4.5 21-5 30.8-1.4"/>
+                  <path d="M543.8 470.9c.1.1.2 17.2.2 38.1v38h-15v-77.2l7.3.5c3.9.3 7.3.6 7.5.6"/>
+                  <path d="M272 478.5v7.5h-3c-5.6 0-13.1 2.2-16.1 4.7-1.6 1.4-4 4.4-5.2 6.7-2 3.8-2.2 5.6-2.3 26.6l-.2 22.5-7.7.3-7.7.3.4-25.3c.3-25.2.3-25.3 3-30.8 6.3-12.7 17.8-19.9 32.1-20h6.7z"/>
+                  <path d="M416.4 474c8 3.1 17.4 12.5 20.7 20.6 2.2 5.5 2.4 7.4 2.7 29.1l.3 23.3H425l-.1-17.8c0-9.7-.2-19.7-.4-22.1-.5-6.2-4.4-13.1-9.4-16.6-3.7-2.6-5.3-3-11.9-3.3-7.3-.4-7.9-.2-12.7 3-6.8 4.6-10.6 11-10.6 17.9 0 7.1 1.2 10 6.7 15.9 4.8 5.1 11.1 8 17.6 8h2.9l-.3 7.2-.3 7.3-7-.1c-13-.1-25.4-8.4-31.8-21.3-2.9-6-3.2-7.4-3.2-16.1 0-8.8.3-10.1 3.4-16.4 5.1-10.4 14.2-18.1 24.5-20.7 5.6-1.4 17.7-.4 24 2.1"/>
+                  <path d="M576.7 473.7c1.9.9 4.7 3.4 6.1 5.6 2.4 3.6 2.7 5.1 2.7 12.2 0 7.2-.3 8.6-2.7 12.2-1.5 2.3-4.1 4.7-5.7 5.4-1.7.8-3.1 1.7-3.1 2 0 .4 2.8 8.2 6.1 17.4 4.9 13.4 5.9 16.9 4.8 17.6-.9.5-1.8.3-2.5-.4-.6-.7-3.7-8.7-7-18l-5.9-16.7H557v17.4c0 14-.3 17.5-1.4 17.9-.8.3-1.7.3-2 0-.3-.4-.6-17.2-.6-37.5V472h10.1c7.3 0 11.1.5 13.6 1.7"/>
+                  <path fill="#1a2e1a" d="M557 491.5V507h8.4c7.5 0 8.8-.3 11.4-2.5 5.5-4.6 6.5-15.9 2-23.3-2.6-4.3-5.2-5.2-14.4-5.2H557z"/>
+                  <path d="M675 486.5v6.5h5c4.3 0 5 .3 5 2s-.7 2-5 2h-5v20.5c0 20.5 0 20.6 2.5 23 1.3 1.4 3.6 2.5 5 2.5 1.8 0 2.5.5 2.5 2 0 2.3-1.7 2.5-7.2.9-6.3-1.7-6.8-3.7-6.8-27.8v-21l-2.7-.3c-1.7-.2-2.9-1-3.1-2.1-.3-1.3.3-1.7 2.7-1.7h3.1v-6.5c0-5.8.2-6.5 2-6.5s2 .7 2 6.5"/>
+                  <path d="M888 486.5v6.5h4.8c2.7 0 5.2.3 5.5.7 1.5 1.4-1.8 3.3-6 3.3h-4.4l.3 21.1c.3 20.8.3 21.1 2.7 23 1.3 1 3.4 1.9 4.7 1.9 1.7 0 2.4.6 2.4 2 0 2.3-1.7 2.5-7.2.9-6.3-1.7-6.8-3.7-6.8-27.8v-21l-2.7-.3c-1.7-.2-2.9-1-3.1-2.1-.3-1.3.3-1.7 2.7-1.7h3.1v-6.5c0-5.8.2-6.5 2-6.5s2 .7 2 6.5"/>
+                  <path d="M603.9 494.7c5.4 4.1 6.5 6.7 6.9 16.8l.4 9.5H598v7.8c0 7.1.2 8.1 2.9 11.2 2.5 3 3.5 3.5 7.4 3.5 4.9 0 7.8-1.9 10.3-6.7 1.8-3.5 4.4-3.7 4.4-.3s-5.4 9.2-9.6 10.4c-7.2 2-14.8-1.1-18.1-7.2-1.4-2.6-1.7-6.2-1.8-19.7 0-17.5.6-20 5.3-24.3 4.4-4 13.3-4.5 18.1-1"/>
+                  <path fill="#1a2e1a" d="M604.4 497c-4.4 1.8-6.4 5.8-6.4 13 0 5.3.4 6.9 1.6 7.4 2.8 1.1 19.2.7 19.9-.5.4-.6.4-4 0-7.7-.6-5.7-1.2-7.1-4-9.9-3.4-3.4-6.7-4.1-11.1-2.3"/>
+                  <path d="M643.2 496.8c2.7 2.7 5.3 9.4 4 10.6-.3.4-1.4.6-2.4.6-1.3 0-1.8-.8-1.8-2.8 0-6.2-6.8-10.4-13.5-8.2-5.8 1.9-8.4 9.8-4.9 14.9.9 1.2 5.4 4.1 10 6.3 9.4 4.4 12.1 7.4 13 14 1.4 11.4-11.7 18.8-22.7 12.6-6.2-3.5-9.3-14.7-3.5-12.5.9.4 1.6 1.7 1.6 2.9 0 6.1 7.9 10.1 14.4 7.4 4.2-1.7 5.6-4.2 5.6-9.5 0-5.2-1.7-6.9-11.5-11.7-10-4.9-12.5-7.9-12.5-14.9 0-4.6.5-6 3.1-8.9 5.3-6.1 15.4-6.5 21.1-.8"/>
+                  <path d="M702.8 494.7c1.3.8 3.2 3.3 4.3 5.6 1.6 3.7 1.9 6.8 1.9 25.4 0 20.6-.1 21.3-2 21.3-1.5 0-2-.7-2-2.5 0-1.4-.4-2.5-1-2.5-.5 0-1 .4-1 .8 0 1.8-6.5 4.4-11.1 4.4-9.6 0-14.7-6.1-13.5-16.4 1.1-10.5 6.8-14.8 19.4-14.8h7.2v-5.1c0-9.8-5.3-15.8-12.7-14.4-4.1.7-8.3 4.5-8.3 7.5 0 1.5-.6 2-2.5 2-1.4 0-2.5-.5-2.5-1.1 0-2.3 3.4-8.1 5.7-9.6 5.2-3.4 13.4-3.7 18.1-.6"/>
+                  <path fill="#1a2e1a" d="M701.5 521.4c-3.8 1.6-5.5 5.3-5.5 11.6 0 3.7.6 5.6 2.4 7.7 4.5 5.2 14.8 3.1 18.3-3.8.7-1.3 1.3-5.7 1.3-9.7V520h-6.7c-3.8.1-8.2.7-9.8 1.4"/>
+                  <path d="M809.9 494.8c1.4 1 3.5 3.4 4.6 5.3 1.8 3.1 2 5.2 2 24.9 0 20.8-.1 21.5-2 21.5-1.4 0-2.1-.8-2.3-2.6l-.3-2.6-2.9 2.7c-5.5 5.1-15.2 4.7-20.2-1-2.4-2.6-2.8-3.9-2.8-9 0-7.6 1.8-12 6.1-15.1 2.8-2 4.9-2.5 11.7-2.8l8.2-.3v-5.7c0-9.5-5-15.1-12.3-13.7-3.6.7-7.1 3.7-8.2 7.3-.7 2.6-4.5 3.2-4.5.8 0-4.3 5.5-10.4 10.5-11.8 3.5-1 9.7.1 12.4 2.1"/>
+                  <path fill="#1a2e1a" d="M808.5 521.6c-2.8 2-5.1 7.2-5.1 11.4 0 10.3 11.4 14.5 19 6.9 2.9-2.9 3-3.4 3-11.5V520h-7.3c-5.1 0-7.9.5-9.6 1.6"/>
+                  <path d="M849.3 494.8c7.4 3.6 8.9 9.8 8.5 35.1-.3 17.1-.4 17.9-2.3 17.9s-2-.8-2.5-22.2c-.5-21.7-.5-22.2-2.9-24.7-3.2-3.4-8-4.2-11.9-2.2-5.3 2.7-5.7 4.3-6.2 27.6-.5 20.7-.6 21.5-2.5 21.5s-2-.7-2-26.5v-26.5l2.3-.3c1.9-.3 2.2.1 2.2 3v3.2l1.6-2.3c1.9-2.6 6.7-5 10.2-5.1 1.3 0 3.8.7 5.5 1.5"/>
+                  <path d="M737 515.7c.5 20.3.7 22.3 2.5 24.3 4.7 5.2 12.5 4.6 16-1.2 1.8-2.9 2.1-5.7 2.5-24.3.4-17.8.7-21 2-21s1.5 3.6 1.5 26.5c0 24.4-.1 26.5-1.7 26.8-1.4.3-1.8-.3-1.8-2.4v-2.7l-2.3 2.1c-4.5 4.2-12.1 4.9-17.4 1.6-4.9-3.1-5.6-6.3-5.9-29.3-.2-11.8-.1-21.8.2-22.3s1.3-.8 2.2-.6c1.5.3 1.8 2.9 2.2 22.5"/>
+                  <path d="M778.5 493.1v3.5l3.6-3.8c2.8-3 4.3-3.8 7-3.8 4.4 0 6.2 1.2 5.3 3.4-.5 1.2-1.4 1.6-2.9 1.2-3.3-.8-8.1 1.2-10.2 4.2-1.6 2.3-1.9 5.6-2.3 23.7-.5 20.2-.6 21-2.5 21s-2-.8-2.3-25.5c-.1-14 0-26.1.3-26.8s1.3-1.2 2.2-1c1.3.3 1.8 1.3 1.8 3.9"/>
+                </g>
+              </svg>
+            </a>
+            <p class="footer-tagline">Sabor · Qualitat · Tradició</p>
+            <p class="footer-by">Alzira, Valencia</p>
+        </div>
+        <div class="footer-cols">
+            <div class="footer-col">
+                <h4>Explorar</h4>
+                <a href="#nosotros">Nosotros</a>
+                <a href="#carta">La Carta</a>
+                <a href="#espacio">El Espacio</a>
+                <a href="#contacto">Contacto</a>
+            </div>
+            <div class="footer-col">
+                <h4>Horario</h4>
+                <table class="footer-horario-table">
+                    <tbody>
+                        <tr><td>Lunes</td><td>Cerrado</td></tr>
+                        <tr><td>Martes</td><td>9:00 – 17:00</td></tr>
+                        <tr><td>Miércoles</td><td>9:00 – 17:00</td></tr>
+                        <tr><td>Jueves</td><td>9:00 – 17:00</td></tr>
+                        <tr><td>Viernes</td><td>9:00 – 17:00</td></tr>
+                        <tr><td>Sábado</td><td>9:00 – 17:00</td></tr>
+                        <tr><td>Domingo</td><td>Cerrado</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="footer-col">
+                <h4>Contacto</h4>
+                <a href="tel:960067070">960 06 70 70</a>
+                <a href="mailto:arnadialzira@gmail.com">arnadialzira@gmail.com</a>
+                <a href="https://www.instagram.com/arnadialzira2.0" target="_blank" rel="noopener">Instagram</a>
+                <a href="https://www.facebook.com/Arnadirestaurant" target="_blank" rel="noopener">Facebook</a>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© 2026 Arnadi Restaurant · Carrer de Gaietà Gómez España, 93 · 46600 Alzira</p>
+        <p>Código Plus: 4HXF+3C</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
